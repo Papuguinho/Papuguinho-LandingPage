@@ -9,6 +9,7 @@ import FAQ from "@/components/FAQ";
 import Benefits from "@/components/Benefits";
 import PartnersCarrossel from "@/components/PartnersCarrossel";
 import Awards from "@/components/Awards";
+import MediaCarousel from "@/components/MediaCarousel";
 import CTA from "@/components/CTA";
 import Developers from "@/components/DevelopersHome";
 import Supporters from "@/components/Supporters";
@@ -45,6 +46,7 @@ const Index = () => {
       <FAQ />
       <Benefits />
       <PartnersCarrossel />
+      <MediaCarousel />
       <Awards />
       <Developers />
       <Supporters />

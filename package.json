@@ -9,7 +9,8 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
-    "optimize:gallery": "node scripts/optimize-gallery.mjs"
+    "optimize:gallery": "node scripts/optimize-gallery.mjs",
+    "optimize:media": "node scripts/optimize-media.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
