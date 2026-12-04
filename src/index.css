@@ -194,13 +194,12 @@ All colors MUST be HSL.
   }
 }
 
-/* Logo: cinza por padrão, colorida no hover */
+/* Logo: cinza por padrão, preta no hover */
 .media-logo {
   filter: grayscale(1) opacity(0.55);
   transition: filter 0.35s ease;
 }
 
 .media-logo-item:hover .media-logo {
-  filter: var(--hover-filter, grayscale(0) sepia(1) saturate(4) hue-rotate(80deg) brightness(1.1));
-  opacity: 1;
+  filter: grayscale(1) opacity(1);
 }
