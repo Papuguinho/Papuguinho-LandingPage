@@ -26,7 +26,7 @@ const Awards = () => {
             {awards.map((award) => (
               <article
                 key={award.title}
-                className="w-full rounded-lg border bg-card p-4 text-center transition-all duration-500 sm:p-6"
+                className="w-full rounded-lg border-2 bg-card p-4 text-center transition-all duration-300 hover:border-primary/50 hover:shadow-lg hover:-translate-y-1 sm:p-6"
               >
                 <div className="flex h-28 items-center justify-center sm:h-36">
                   <img

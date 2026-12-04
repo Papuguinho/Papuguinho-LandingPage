@@ -21,7 +21,7 @@ const Gallery = () => {
           {previewScreens.map((screen, index) => (
             <Card
               key={screen.title}
-              className="overflow-hidden hover:shadow-lg transition-shadow duration-300 animate-fade-in-up flex flex-col"
+              className="overflow-hidden border-2 hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-fade-in-up flex flex-col"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="aspect-video bg-gradient-to-br from-primary/5 to-accent/5 overflow-hidden flex items-center justify-center p-2">
