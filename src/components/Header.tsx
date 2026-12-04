@@ -39,6 +39,7 @@ const Header = () => {
   const navItems = [
     { label: "Início", id: "hero" },
     { label: "Galeria", id: "gallery" },
+    { label: "Estúdio", id: "estudio" },
     { label: "Vídeos", id: "videos" },
     { label: "FAQ", id: "faq" },
     { label: "Parcerias", id: "partners" },

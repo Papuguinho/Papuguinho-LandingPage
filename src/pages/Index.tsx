@@ -11,6 +11,7 @@ import PartnersCarrossel from "@/components/PartnersCarrossel";
 import Awards from "@/components/Awards";
 import MediaCarousel from "@/components/MediaCarousel";
 import CTA from "@/components/CTA";
+import EstudioPapuguinho from "@/components/EstudioPapuguinho";
 import Developers from "@/components/DevelopersHome";
 import Supporters from "@/components/Supporters";
 import Footer from "@/components/Footer";
@@ -41,6 +42,7 @@ const Index = () => {
         <Features />
       </div>
       <Gallery />
+      <EstudioPapuguinho />
       <VideoDemo />
       <SupportSection />
       <FAQ />
