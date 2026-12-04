@@ -12,7 +12,6 @@ import MediaCarousel from "@/components/MediaCarousel";
 import CTA from "@/components/CTA";
 import EstudioPapuguinho from "@/components/EstudioPapuguinho";
 import Developers from "@/components/DevelopersHome";
-import Supporters from "@/components/Supporters";
 import Footer from "@/components/Footer";
 import SupportSection from "@/components/SupportSection";
 // import SupportFab from "@/components/SupportFab";
@@ -48,7 +47,6 @@ const Index = () => {
       <MediaCarousel />
       <Awards />
       <Developers />
-      <Supporters />
       <FAQ />
       <div id="cta">
         <CTA />
