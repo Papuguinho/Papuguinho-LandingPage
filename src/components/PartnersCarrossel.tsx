@@ -65,7 +65,7 @@ const PartnersCarrossel = () => {
                 <a
                   className={`w-full max-w-[17rem] sm:max-w-sm rounded-lg border bg-card p-4 sm:p-6 text-center transition-all duration-500 ${
                     index === activeIndex
-                      ? "border-primary/70 shadow-[0_12px_30px_rgba(0,0,0,0.15)] sm:scale-105 sm:shadow-[0_18px_45px_rgba(0,0,0,0.18)]"
+                      ? "border-primary/70 sm:scale-105"
                       : "sm:scale-90 opacity-80"
                   }`}
                 >

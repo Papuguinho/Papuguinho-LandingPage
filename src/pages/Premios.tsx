@@ -1,8 +1,8 @@
 import { useEffect } from "react";
-import { Link } from "react-router-dom";
 import { Card } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BackButton from "@/components/BackButton";
 import { awards } from "@/data/awardsData";
 
 const Premios = () => {
@@ -15,6 +15,9 @@ const Premios = () => {
       <Header />
       <section id="awards" className="bg-muted/30 pb-20 pt-28">
         <div className="container mx-auto px-4">
+          <div className="mb-4">
+            <BackButton />
+          </div>
           <div className="mb-12 animate-fade-in-up text-center">
             <h1 className="mb-4 text-4xl font-bold text-primary">Premiações</h1>
             <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
@@ -52,12 +55,6 @@ const Premios = () => {
           </div>
 
           <div className="mt-10 text-center">
-            <Link
-              to="/"
-              className="text-sm font-medium text-primary underline underline-offset-4 hover:text-primary/80"
-            >
-              Voltar para a página inicial
-            </Link>
           </div>
         </div>
       </section>

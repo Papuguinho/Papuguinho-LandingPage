@@ -34,7 +34,7 @@ export const developers: Developer[] = [
     name: "Gabriel de Paula Baroni",
     role: "Cofundador, Desenvolvedor de Software e Pesquisador",
     description:
-      "Técnico em Informática e pesquisador (IFSP-Jacareí), cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (UNIFESP-São José dos Campos). Responsável pelo desenvolvimento do software com arquitetura em Flutter e serviços do Firebase.",
+      "Técnico em Informática (IFSP-Jacareí), cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (ICT-Unifesp). Responsável pelo desenvolvimento do software com arquitetura em React Native, Nodejs e serviços do Firebase.",
     initials: "GB",
     image: "https://gabrielbaroni.vercel.app/assets/hero/eu.jpg",
     links: [
@@ -57,9 +57,9 @@ export const developers: Developer[] = [
   },
   {
     name: "Manuela Antonelli",
-    role: "Cofundadora, Desenvolvedora Web, Pesquisadora",
+    role: "Cofundadora, Gerente de Parcerias, Desenvolvedora Web, Pesquisadora",
     description:
-      "Cursando Análise e Desenvolvimento de Sistemas (IFSP-Jacareí) e Pedagogia e Educação (UNINTER). Responsável pelo desenvolvimento do site informativo, adaptações inclusivas e pedagógicas do aplicativo.",
+      "Cursando Análise e Desenvolvimento de Sistemas (IFSP-Jacareí) e Pedagogia e Educação (UNINTER). Responsável pela gestão de parcerias, desenvolvimento do site informativo e adaptações inclusivas e pedagógicas do aplicativo.",
     initials: "MA",
     image: "https://github.com/ManuelaAntonelli.png",
     links: [
@@ -72,7 +72,7 @@ export const developers: Developer[] = [
   name: "José Antonio de Carvalho Neto",
   role: "Cofundador, Desenvolvedor de Software e Pesquisador",
   description:
-    "Cursando Análise e Desenvolvimento de Sistemas (IFSP-Jacareí). Responsável pelo desenvolvimento do software com arquitetura em Flutter e serviços do Firebase.",
+    "Cursando Análise e Desenvolvimento de Sistemas (IFSP-Jacareí). Responsável pelo desenvolvimento do software com arquitetura em React Native, Nodejs e serviços do Firebase.",
   initials: "JC",
   image: "https://github.com/joseantoniodecarvalhoneto.png",
   links: [
@@ -85,7 +85,7 @@ export const developers: Developer[] = [
     name: "Denise Stringhini",
     role: "Orientadora do Projeto",
     description:
-    "Doutora  e Mestre em Ciência da Computação pela UFRGS, Professora (UNIFESP), Responsável pela orientação científica e coordenação da equipe.",
+    "Doutora e Mestre em Ciência da Computação pela UFRGS, Professora (UNIFESP), Responsável pela orientação científica e coordenação da equipe.",
     initials: "DS",
     image: deniseImage,
   },
@@ -94,7 +94,7 @@ export const developers: Developer[] = [
     name: "Felipe Silva Mantuani",
     role: "Desenvolvedor de Software",
     description:
-      "Técnico em Informática (IFSP-Jacareí), cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (UNIFESP-São José dos Campos). Auxiliar no desenvolvimento do software.",
+      "Técnico em Informática (IFSP-Jacareí), cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (ICT-Unifesp). Auxiliar no desenvolvimento do software.",
     initials: "FM",
     image: "https://github.com/Felipe-Mantuani.png",
     links: [
@@ -127,7 +127,7 @@ export const developers: Developer[] = [
   {
     name: "Luiz Felipe Jesus Silva",
     role: "Designer UI/UX & Desenvolvedor de Software",
-    description: "Cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (UNIFESP-São José dos Campos). Auxiliar no desenvolvimento do software & design.",
+    description: "Cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (ICT-Unifesp). Auxiliar no desenvolvimento do software & design.",
     image: luizFelipeImage,
     initials: "LF",
     links: [
@@ -136,8 +136,8 @@ export const developers: Developer[] = [
   },
   {
     name: "Victor Anunciato",
-    role: "Designer & ilustrador",
-    description: "Cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (UNIFESP-São José dos Campos). Auxiliar em ilustração e identidade visual.",
+    role: "Designer, ilustrador e Desenvolvedor de Software",
+    description: "Cursando Bacharelado Interdisciplinar em Ciência e Tecnologia (ICT-Unifesp). Auxiliar em ilustração e identidade visual.",
     initials: "VA",
     image: victorImage,
     links: [

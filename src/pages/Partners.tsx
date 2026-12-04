@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/card";
 import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BackButton from "@/components/BackButton";
 import { partners } from "@/data/partnersData";
 
 const Partners = () => {
@@ -14,6 +15,9 @@ const Partners = () => {
       <Header />
       <section id="partners" className="pt-28 pb-20 bg-muted/30">
         <div className="container mx-auto px-4">
+          <div className="mb-4">
+            <BackButton />
+          </div>
           <div className="text-center mb-12 animate-fade-in-up">
             <h2 className="text-4xl font-bold mb-4 text-primary">Parcerias</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">

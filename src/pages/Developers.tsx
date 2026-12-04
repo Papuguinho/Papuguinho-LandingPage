@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import BackButton from "@/components/BackButton";
 import { developers, type Developer } from "@/data/developersData";
 import { supporters, type Supporter } from "@/data/supportersData";
 
@@ -145,6 +146,9 @@ const Developers = () => {
 
       <section id="developers" className="bg-background py-12 sm:py-16">
         <div className="container mx-auto px-4">
+          <div className="mb-4">
+            <BackButton />
+          </div>
           <div className="mb-10 text-center sm:mb-12">
             <h1 className="mb-3 break-words px-2 text-3xl font-bold leading-tight text-primary sm:mb-4 sm:text-4xl">
               Desenvolvedores
