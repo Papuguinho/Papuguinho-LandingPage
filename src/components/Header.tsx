@@ -40,7 +40,6 @@ const Header = () => {
     { label: "Início", id: "hero" },
     { label: "Galeria", id: "gallery" },
     { label: "Estúdio", id: "estudio" },
-    { label: "Vídeos", id: "videos" },
     { label: "Parcerias", id: "partners" },
     { label: "Premiações", id: "awards" },
     { label: "Desenvolvedores", id: "developers" },

@@ -4,7 +4,6 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Features from "@/components/Features";
 import Gallery from "@/components/Gallery";
-import VideoDemo from "@/components/VideoDemo";
 import FAQ from "@/components/FAQ";
 import Benefits from "@/components/Benefits";
 import PartnersCarrossel from "@/components/PartnersCarrossel";
@@ -43,7 +42,6 @@ const Index = () => {
       </div>
       <Gallery />
       <EstudioPapuguinho />
-      <VideoDemo />
       <SupportSection />
       <Benefits />
       <PartnersCarrossel />
