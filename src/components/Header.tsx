@@ -41,10 +41,10 @@ const Header = () => {
     { label: "Galeria", id: "gallery" },
     { label: "Estúdio", id: "estudio" },
     { label: "Vídeos", id: "videos" },
-    { label: "FAQ", id: "faq" },
     { label: "Parcerias", id: "partners" },
     { label: "Premiações", id: "awards" },
     { label: "Desenvolvedores", id: "developers" },
+    { label: "FAQ", id: "faq" },
   ];
 
   return (

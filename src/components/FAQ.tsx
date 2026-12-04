@@ -47,6 +47,11 @@ const FAQ = () => {
       answer:
         "Adoraríamos ouvir sua experiência! Você pode enviar sugestões, relatar problemas ou compartilhar sua história através dos nossos canais de contato. Seu feedback é fundamental para melhorarmos continuamente o aplicativo.",
     },
+    {
+      question: "O Estúdio Papuguinho está dentro do app Papuguinho?",
+      answer:
+        "Não. O Estúdio Papuguinho é um produto separado, acessado pelo navegador em estudio.papuguinho.com. Ele é um gerador de pranchas de CAA por IA — você descreve um tema e recebe uma prancha pronta para editar, imprimir ou usar como comunicador. As pranchas criadas no Estúdio aparecem automaticamente no app Papuguinho, e vice-versa, desde que você esteja conectado com a mesma conta.",
+    },
   ];
 
   return (

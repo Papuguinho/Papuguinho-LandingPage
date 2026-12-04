@@ -45,13 +45,13 @@ const Index = () => {
       <EstudioPapuguinho />
       <VideoDemo />
       <SupportSection />
-      <FAQ />
       <Benefits />
       <PartnersCarrossel />
       <MediaCarousel />
       <Awards />
       <Developers />
       <Supporters />
+      <FAQ />
       <div id="cta">
         <CTA />
       </div>
