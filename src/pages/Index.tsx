@@ -40,10 +40,10 @@ const Index = () => {
       <div id="features">
         <Features />
       </div>
+      <Benefits />
       <Gallery />
       <EstudioPapuguinho />
       <SupportSection />
-      <Benefits />
       <PartnersCarrossel />
       <MediaCarousel />
       <Awards />
