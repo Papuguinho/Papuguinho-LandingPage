@@ -51,7 +51,7 @@ export const partners: Partner[] = [
     link: "",
   },
   {
-    name: "EasyTech",
+    name: "Easy Tech Podcast",
     description: "Parceira estratégica no suporte tecnológico e na conexão do projeto com a comunidade de TI, impulsionando nossa visibilidade por meio de entrevistas em podcasts, testes de novos sistemas e espaço para palestras em seus eventos.",
     image: easyTech,
     link: "https://easytechpodcast.com.br/"
