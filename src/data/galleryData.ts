@@ -11,6 +11,13 @@ export type ScreenItem = {
   description: string;
   image: string;
   features?: string[];
+  /**
+   * ID do vídeo de tutorial no YouTube (vídeo "Não listado").
+   * É só a parte final do link, NÃO a URL inteira.
+   * Ex.: para https://youtu.be/dQw4w9WgXcQ  ->  videoId: "dQw4w9WgXcQ"
+   * Deixe vazio/omita para esconder o botão "Ver tutorial".
+   */
+  videoId?: string;
 };
 
 export const galleryScreens: ScreenItem[] = [
@@ -20,6 +27,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "A tela principal de comunicação do Papuguinho, reunindo os pictogramas mais frequentes",
     image: pranchaPrincipalImage,
+    videoId: "q3711xzCogM", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Grade intuitiva de pictogramas ARASAAC",
       "Síntese de voz com pronúncia clara das palavras",
@@ -32,6 +40,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Organização em categorias temáticas para enriquecer o vocabulário.",
     image: pranchasTematicasImage,
+    videoId: "Whht0G1Kn68", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Divisão por categorias (alimentos, ações, lugares)",
       "Possibilidade de criar novos temas personalizados",
@@ -44,6 +53,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Organização em categorias temáticas para dar previsibilidade ao cotidiano. ",
     image: rotinasImage,
+    videoId: "zbDuhqgTUn0", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Divisão por tipos de rotinas",
       "Possibilidade de criar novas rotinas personalizadas",
@@ -56,6 +66,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Permite o cadastro e Login rápido e seguro dos usuários, garantindo acesso personalizado às pranchas e configurações do aplicativo.",
     image: cadastroImage,
+    videoId: "", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Cadastro simples com e-mail e senha ou por uma conta Google",
       "Segurança e privacidade dos dados salvos na nuvem",
@@ -67,6 +78,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Registra as frases e pranchas utilizadas recentemente, permitindo repetir expressões com facilidade e acompanhar a evolução do uso do app.",
     image: historicoImage,
+    videoId: "1M6TzuYL46U", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Acesso rápido às frases montadas recentemente",
       "Histórico cronológico de comunicações",
@@ -79,6 +91,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Ao ser ativado, esse modo bloqueia a seção de Ajustes e trava a tela do dispositivo no aplicativo.",
     image: ModoInfantil,
+    videoId: "Lrffe5md4F4", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Torna o ambiente digital seguro para a criança",
       "Bloqueia notificações",
@@ -96,6 +109,7 @@ export const galleryScreens: ScreenItem[] = [
     title: "Nome da Tela",
     description: "Descrição da tela e de sua finalidade.",
     image: novaImagem,
+    videoId: "", // TODO: ID do vídeo (YouTube "Não listado"); vazio = sem botão
     features: [
       "Recurso ou função 1",
       "Recurso ou função 2",
