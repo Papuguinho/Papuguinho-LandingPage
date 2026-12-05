@@ -41,6 +41,25 @@ const Awards = () => {
                 <h3 className="mt-4 min-h-10 text-sm font-semibold text-foreground sm:mt-5 sm:min-h-12 sm:text-base">
                   {award.title}
                 </h3>
+
+                {award.url && (
+                  <div className="mt-3">
+                    <Button
+                      asChild
+                      variant="outline"
+                      size="sm"
+                      className="hover:bg-primary hover:text-primary-foreground hover:border-primary"
+                    >
+                      <a
+                        href={award.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Confira
+                      </a>
+                    </Button>
+                  </div>
+                )}
               </article>
             ))}
           </div>

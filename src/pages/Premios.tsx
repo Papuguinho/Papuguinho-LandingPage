@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BackButton from "@/components/BackButton";
@@ -49,6 +50,24 @@ const Premios = () => {
                   <p className="text-sm leading-relaxed text-muted-foreground">
                     {award.description}
                   </p>
+                  {award.url && (
+                    <div className="mt-4 text-center">
+                      <Button
+                        asChild
+                        variant="outline"
+                        size="sm"
+                        className="hover:bg-primary hover:text-primary-foreground hover:border-primary"
+                      >
+                        <a
+                          href={award.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Confira
+                        </a>
+                      </Button>
+                    </div>
+                  )}
                 </div>
               </Card>
             ))}
