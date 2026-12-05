@@ -106,7 +106,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Permite adaptar as pranchas às necessidades de cada usuário, ajustando pictogramas, cores e organização dos itens.",
     image: personalizacaoPranchasImage,
-    videoId: "", // TODO: ID do vídeo (YouTube "Não listado")
+    videoId: "Ikj53_v9U9c", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Adicionar, remover e reorganizar pictogramas",
       "Personalizar cores e rótulos de cada item",
@@ -119,7 +119,7 @@ export const galleryScreens: ScreenItem[] = [
     description:
       "Ajuste o tamanho dos pictogramas para melhorar a visualização e a acessibilidade conforme a necessidade de cada pessoa.",
     image: tamanhoImagensImage,
-    videoId: "", // TODO: ID do vídeo (YouTube "Não listado")
+    videoId: "vN0OaomT1d0", // TODO: ID do vídeo (YouTube "Não listado")
     features: [
       "Aumentar ou reduzir o tamanho dos pictogramas",
       "Melhora a visualização para diferentes necessidades",
