@@ -52,7 +52,7 @@ const Benefits = () => {
               </p>
               <div className="pt-4 border-t border-border">
                 <p className="text-sm text-muted-foreground italic">
-                  "Projeto desenvolvido por estudantes do Instituto Federal de São Paulo 
+                  "Projeto desenvolvido por estudantes do Instituto Federal de São Paulo, ICT-Unifesp e Unesp 
                   com o objetivo de promover inclusão e acessibilidade através da tecnologia."
                 </p>
               </div>

@@ -38,13 +38,12 @@ const Header = () => {
 
   const navItems = [
     { label: "Início", id: "hero" },
-    { label: "Sobre", id: "about" },
-    { label: "Recursos", id: "features" },
     { label: "Galeria", id: "gallery" },
-    { label: "Vídeos", id: "videos" },
-    { label: "FAQ", id: "faq" },
+    { label: "Estúdio", id: "estudio" },
     { label: "Parcerias", id: "partners" },
+    { label: "Premiações", id: "awards" },
     { label: "Desenvolvedores", id: "developers" },
+    { label: "FAQ", id: "faq" },
   ];
 
   return (
@@ -53,7 +52,7 @@ const Header = () => {
         isScrolled ? "bg-background/95 backdrop-blur-md shadow-md" : "bg-transparent"
       }`}
     >
-      <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
+      <nav className="w-full px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
           <img src={papuguinhoLogo} alt="Papuguinho" className="h-10 w-10 object-contain" />
           <span className="text-xl font-bold text-primary font-display">Papuguinho</span>
@@ -62,14 +61,15 @@ const Header = () => {
         {/* Desktop Navigation (lg+) */}
         <div className="hidden lg:flex items-center gap-6">
           {navItems.map((item) => (
-            <button
-              key={item.id}
-              onClick={() => scrollToSection(item.id)}
-              className="text-foreground/80 hover:text-primary transition-colors font-medium"
-            >
-              {item.label}
-            </button>
-          ))}
+              <button
+                key={item.id}
+                onClick={() => scrollToSection(item.id)}
+                className="text-foreground/80 hover:text-primary transition-colors font-medium"
+              >
+                {item.label}
+              </button>
+            )
+          )}
           {/* "Apoiar" era só mais um link de texto no meio dos outros oito e
               sumia. Vira botão âmbar: é a única coisa em âmbar no cabeçalho. */}
           <Button
@@ -121,14 +121,15 @@ const Header = () => {
           </SheetHeader>
           <nav className="flex flex-col gap-2 mt-6">
             {navItems.map((item) => (
-              <button
-                key={item.id}
-                onClick={() => scrollToSection(item.id)}
-                className="text-left text-foreground/80 hover:text-primary hover:bg-accent transition-colors font-medium py-3 px-3 rounded-md"
-              >
-                {item.label}
-              </button>
-            ))}
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.id)}
+                  className="text-left text-foreground/80 hover:text-primary hover:bg-accent transition-colors font-medium py-3 px-3 rounded-md"
+                >
+                  {item.label}
+                </button>
+              )
+            )}
             <Button
               asChild
               className="w-full mt-4 bg-secondary text-secondary-foreground hover:bg-secondary/90"

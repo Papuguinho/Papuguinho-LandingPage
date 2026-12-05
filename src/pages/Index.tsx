@@ -4,13 +4,14 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Features from "@/components/Features";
 import Gallery from "@/components/Gallery";
-import VideoDemo from "@/components/VideoDemo";
 import FAQ from "@/components/FAQ";
 import Benefits from "@/components/Benefits";
+import PartnersCarrossel from "@/components/PartnersCarrossel";
+import Awards from "@/components/Awards";
+import MediaCarousel from "@/components/MediaCarousel";
 import CTA from "@/components/CTA";
-import Partners from "@/components/Partners";
-import Developers from "@/components/Developers";
-import Supporters from "@/components/Supporters";
+import EstudioPapuguinho from "@/components/EstudioPapuguinho";
+import Developers from "@/components/DevelopersHome";
 import Footer from "@/components/Footer";
 import SupportSection from "@/components/SupportSection";
 // import SupportFab from "@/components/SupportFab";
@@ -35,20 +36,18 @@ const Index = () => {
       <div id="hero">
         <Hero />
       </div>
-      <div id="about">
-        <About />
-      </div>
       <div id="features">
         <Features />
       </div>
-      <Gallery />
-      <VideoDemo />
-      <SupportSection />
-      <FAQ />
       <Benefits />
-      <Partners />
+      <Gallery />
+      <EstudioPapuguinho />
+      <SupportSection />
+      <PartnersCarrossel />
+      <MediaCarousel />
+      <Awards />
       <Developers />
-      <Supporters />
+      <FAQ />
       <div id="cta">
         <CTA />
       </div>

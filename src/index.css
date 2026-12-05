@@ -158,3 +158,48 @@ All colors MUST be HSL.
     html { scroll-behavior: auto; }
   }
 }
+
+/* ─── MediaCarousel ──────────────────────────────────────────────────────────
+ *
+ * Carrossel infinito de logos de emissoras.
+ *
+ * Estratégia de velocidade constante:
+ *   - Cada logo ocupa ~176 px (w-32 = 128 px + gap de 48 px).
+ *   - A faixa visível rola a 60 px/s.
+ *   - Duração = (nº de logos originais × 176 px) ÷ 60 px/s
+ *     calculada como: calc(var(--items) * 2.93s)
+ *   - A animation percorre exatamente 50% da largura total (que contém o
+ *     dobro dos itens), recomeçando do zero sem salto visível.
+ *
+ * prefers-reduced-motion: pausa a animação.
+ */
+
+@keyframes media-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.media-track-wrapper:hover .media-track {
+  animation-play-state: paused;
+}
+
+.media-track {
+  animation: media-scroll calc(var(--items, 6) * 2.93s) linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media-track {
+    animation-play-state: paused;
+  }
+}
+
+/* Logo: cinza por padrão, preta no hover */
+.media-logo {
+  filter: grayscale(1) opacity(0.55);
+  transition: filter 0.35s ease;
+}
+
+.media-logo-item:hover .media-logo {
+  filter: grayscale(1) opacity(1);
+}
