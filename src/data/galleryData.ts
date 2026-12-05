@@ -4,6 +4,8 @@ import pranchasTematicasImage from "@/assets/gallery/pranchasTematicas.webp";
 import historicoImage from "@/assets/gallery/historico.webp";
 import rotinasImage from "@/assets/gallery/rotinas.webp";
 import ModoInfantil from "@/assets/gallery/ModoInfantil.webp";
+import personalizacaoPranchasImage from "@/assets/gallery/personalizacaoPranchas.webp";
+import tamanhoImagensImage from "@/assets/gallery/tamanhoImagens.webp";
 
 export type ScreenItem = {
   id?: string;
@@ -96,6 +98,32 @@ export const galleryScreens: ScreenItem[] = [
       "Torna o ambiente digital seguro para a criança",
       "Bloqueia notificações",
       "Ao ativar o Modo Infantil o responsável tem certeza de que a criança está dentro do Papuguinho",
+    ],
+  },
+  {
+    id: "personalizacao-pranchas",
+    title: "Personalização de Pranchas",
+    description:
+      "Permite adaptar as pranchas às necessidades de cada usuário, ajustando pictogramas, cores e organização dos itens.",
+    image: personalizacaoPranchasImage,
+    videoId: "", // TODO: ID do vídeo (YouTube "Não listado")
+    features: [
+      "Adicionar, remover e reorganizar pictogramas",
+      "Personalizar cores e rótulos de cada item",
+      "Pranchas sob medida para cada usuário",
+    ],
+  },
+  {
+    id: "tamanho-imagens",
+    title: "Tamanho das Imagens",
+    description:
+      "Ajuste o tamanho dos pictogramas para melhorar a visualização e a acessibilidade conforme a necessidade de cada pessoa.",
+    image: tamanhoImagensImage,
+    videoId: "", // TODO: ID do vídeo (YouTube "Não listado")
+    features: [
+      "Aumentar ou reduzir o tamanho dos pictogramas",
+      "Melhora a visualização para diferentes necessidades",
+      "Mais conforto e acessibilidade no uso diário",
     ],
   },
   /*
