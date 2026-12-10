@@ -161,40 +161,42 @@ All colors MUST be HSL.
 
 /* ─── MediaCarousel ──────────────────────────────────────────────────────────
  *
- * Carrossel infinito de logos de emissoras.
+ * Esteira contínua de logos (marquee). O trilho (.media-marquee-track) contém
+ * VÁRIAS cópias idênticas da lista (COPIES, definido no componente), numa fila
+ * só. A animação desloca para a esquerda exatamente UMA cópia: como são COPIES
+ * cópias, isso é -100%/COPIES da largura do trilho. No fim desse deslocamento a
+ * tela é idêntica ao início, então o reinício é invisível — e, por haver cópias
+ * suficientes, nunca aparece espaço vazio à direita em telas largas.
  *
- * Estratégia de velocidade constante:
- *   - Cada logo ocupa ~176 px (w-32 = 128 px + gap de 48 px).
- *   - A faixa visível rola a 60 px/s.
- *   - Duração = (nº de logos originais × 176 px) ÷ 60 px/s
- *     calculada como: calc(var(--items) * 2.93s)
- *   - A animation percorre exatamente 50% da largura total (que contém o
- *     dobro dos itens), recomeçando do zero sem salto visível.
- *
- * prefers-reduced-motion: pausa a animação.
+ * A duração vem inline do componente. O movimento pausa no hover.
  */
 
-@keyframes media-scroll {
+@keyframes media-marquee-scroll {
   from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
+  to   { transform: translateX(calc(-100% / var(--marquee-copies))); }
 }
 
-.media-track-wrapper:hover .media-track {
-  animation-play-state: paused;
-}
-
-.media-track {
-  animation: media-scroll calc(var(--items, 6) * 2.93s) linear infinite;
+.media-marquee-track {
+  animation-name: media-marquee-scroll;
+  animation-duration: var(--marquee-duration, 20s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
   will-change: transform;
 }
 
+.media-marquee:hover .media-marquee-track {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .media-track {
-    animation-play-state: paused;
+  /* Acessibilidade: quem pede menos movimento recebe o mesmo deslize, porém
+     ~2x mais lento (em vez de parar ou arrastar em 180s, que parecia travado). */
+  .media-marquee-track {
+    animation-duration: calc(var(--marquee-duration, 20s) * 2);
   }
 }
 
-/* Logo: cinza por padrão, preta no hover */
+/* Logo: cinza por padrão, colorida no hover */
 .media-logo {
   filter: grayscale(1) opacity(0.55);
   transition: filter 0.35s ease;
