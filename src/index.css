@@ -196,8 +196,17 @@ All colors MUST be HSL.
   }
 }
 
-/* Logo: cinza por padrão, colorida no hover */
+/* Logo: cinza por padrão, colorida no hover.
+ *
+ * Tamanho uniforme: cada SVG tem uma proporção diferente, então fixamos a
+ * ALTURA (o container define h-12 / h-14) e deixamos a largura seguir a
+ * proporção, com um teto para os logos muito horizontais (O Globo, MCTI) não
+ * virarem faixas largas. Assim todos aparentam o mesmo "peso" na esteira.
+ */
 .media-logo {
+  height: 100%;
+  width: auto;
+  max-width: 9rem;
   filter: grayscale(1) opacity(0.55);
   transition: filter 0.35s ease;
 }

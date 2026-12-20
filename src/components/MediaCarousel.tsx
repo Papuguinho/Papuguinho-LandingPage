@@ -72,7 +72,7 @@ const MediaCarousel = () => {
                     ? `Cobertura do Papuguinho: ${outlet.name}`
                     : undefined
                 }
-                className="media-logo-item mr-12 flex h-12 w-32 shrink-0 items-center justify-center sm:h-14"
+                className="media-logo-item mr-12 flex h-12 shrink-0 items-center justify-center sm:h-14"
               >
                 <img
                   src={outlet.image}
@@ -80,7 +80,12 @@ const MediaCarousel = () => {
                   loading="eager"
                   decoding="async"
                   draggable={false}
-                  className="media-logo max-h-full max-w-full object-contain"
+                  className="media-logo object-contain"
+                  style={
+                    outlet.scale
+                      ? { transform: `scale(${outlet.scale})` }
+                      : undefined
+                  }
                 />
               </Tag>
             );
