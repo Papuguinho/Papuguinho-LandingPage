@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Heart, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import {
@@ -24,9 +24,9 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // O cabeçalho também é usado fora da home (/apoie). Lá as seções não existem,
-  // então rolar não adianta: tem que voltar para "/" com o #hash, que o
-  // Index.tsx reposiciona depois de montar.
+  // O cabeçalho também é usado fora da home (ex.: /parcerias, /premios). Lá as
+  // seções não existem, então rolar não adianta: tem que voltar para "/" com o
+  // #hash, que o Index.tsx reposiciona depois de montar.
   const scrollToSection = (id: string) => {
     setIsMobileMenuOpen(false);
     if (pathname !== "/") {
@@ -70,36 +70,13 @@ const Header = () => {
               </button>
             )
           )}
-          {/* "Apoiar" era só mais um link de texto no meio dos outros oito e
-              sumia. Vira botão âmbar: é a única coisa em âmbar no cabeçalho. */}
-          <Button
-            asChild
-            size="sm"
-            className="bg-secondary text-secondary-foreground hover:bg-secondary/90 shadow-md"
-          >
-            <Link to="/apoie">
-              <Heart className="w-4 h-4 mr-1.5" aria-hidden="true" />
-              Apoiar
-            </Link>
-          </Button>
           <Button onClick={() => scrollToSection("cta")} size="sm">
             Download
           </Button>
         </div>
 
-        {/* Mobile/Tablet: o "Apoiar" fica FORA do menu sanduíche de propósito —
-            escondido atrás de um ícone ninguém acha. */}
+        {/* Mobile/Tablet */}
         <div className="flex items-center gap-2 lg:hidden">
-          <Button
-            asChild
-            size="sm"
-            className="bg-secondary text-secondary-foreground hover:bg-secondary/90 shadow-md"
-          >
-            <Link to="/apoie">
-              <Heart className="w-4 h-4 mr-1.5" aria-hidden="true" />
-              Apoiar
-            </Link>
-          </Button>
           <button
             className="text-foreground p-1"
             onClick={() => setIsMobileMenuOpen(true)}
@@ -130,15 +107,6 @@ const Header = () => {
                 </button>
               )
             )}
-            <Button
-              asChild
-              className="w-full mt-4 bg-secondary text-secondary-foreground hover:bg-secondary/90"
-            >
-              <Link to="/apoie" onClick={() => setIsMobileMenuOpen(false)}>
-                <Heart className="w-4 h-4 mr-2" aria-hidden="true" />
-                Apoiar o Papuguinho
-              </Link>
-            </Button>
             <Button onClick={() => scrollToSection("cta")} className="w-full">
               Download
             </Button>
