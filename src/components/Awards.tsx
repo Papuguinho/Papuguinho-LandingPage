@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { awards } from "@/data/awardsData";
+import { homeAwards } from "@/data/awardsData";
 
 const Awards = () => {
   return (
@@ -23,43 +23,45 @@ const Awards = () => {
       <section className="pb-8">
         <div className="container mx-auto px-4">
           <div className="mx-auto grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {awards.map((award) => (
+            {homeAwards.map((award) => (
               <article
                 key={award.title}
-                className="w-full rounded-lg border-2 bg-card p-4 text-center transition-all duration-300 hover:border-primary/50 hover:shadow-lg hover:-translate-y-1 sm:p-6"
+                className="flex w-full flex-col overflow-hidden rounded-lg border-2 bg-card text-center transition-all duration-300 hover:border-primary/50 hover:shadow-lg hover:-translate-y-1"
               >
-                <div className="flex h-28 items-center justify-center sm:h-36">
+                <div className="h-36 w-full overflow-hidden sm:h-44">
                   <img
                     src={award.image}
                     alt={award.title}
                     loading="lazy"
                     decoding="async"
-                    className="max-h-full max-w-full object-contain"
+                    className="h-full w-full object-cover"
                   />
                 </div>
 
-                <h3 className="mt-4 min-h-10 text-sm font-semibold text-foreground sm:mt-5 sm:min-h-12 sm:text-base">
-                  {award.title}
-                </h3>
+                <div className="flex flex-1 flex-col p-4 sm:p-6">
+                  <h3 className="min-h-10 text-sm font-semibold text-foreground sm:min-h-12 sm:text-base">
+                    {award.title}
+                  </h3>
 
-                {award.url && (
-                  <div className="mt-3">
-                    <Button
-                      asChild
-                      variant="outline"
-                      size="sm"
-                      className="hover:bg-primary hover:text-primary-foreground hover:border-primary"
-                    >
-                      <a
-                        href={award.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                  {award.url && (
+                    <div className="mt-3">
+                      <Button
+                        asChild
+                        variant="outline"
+                        size="sm"
+                        className="hover:bg-primary hover:text-primary-foreground hover:border-primary"
                       >
-                        Confira
-                      </a>
-                    </Button>
-                  </div>
-                )}
+                        <a
+                          href={award.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Confira
+                        </a>
+                      </Button>
+                    </div>
+                  )}
+                </div>
               </article>
             ))}
           </div>

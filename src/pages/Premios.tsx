@@ -34,13 +34,13 @@ const Premios = () => {
                 className="flex flex-col overflow-hidden transition-shadow duration-300 hover:shadow-lg"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="flex h-48 items-center justify-center bg-background p-6">
+                <div className="h-48 w-full overflow-hidden">
                   <img
                     src={award.image}
                     alt={award.title}
                     loading="lazy"
                     decoding="async"
-                    className="max-h-full max-w-full object-contain"
+                    className="h-full w-full object-cover"
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-5">

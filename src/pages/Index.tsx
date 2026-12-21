@@ -13,8 +13,6 @@ import CTA from "@/components/CTA";
 import EstudioPapuguinho from "@/components/EstudioPapuguinho";
 import Developers from "@/components/DevelopersHome";
 import Footer from "@/components/Footer";
-import SupportSection from "@/components/SupportSection";
-// import SupportFab from "@/components/SupportFab";
 
 const Index = () => {
   // Numa SPA o navegador processa o #hash ANTES de o React montar, então o alvo
@@ -42,7 +40,6 @@ const Index = () => {
       <Benefits />
       <Gallery />
       <EstudioPapuguinho />
-      <SupportSection />
       <PartnersCarrossel />
       <MediaCarousel />
       <Awards />
@@ -52,7 +49,6 @@ const Index = () => {
         <CTA />
       </div>
       <Footer />
-      {/* <SupportFab /> */}
     </main>
   );
 };
